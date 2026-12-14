@@ -94,7 +94,7 @@ aura = "".join(f'<circle cx="{CX}" cy="{CY}" r="{r}" fill="none" stroke="{c}" st
                for r, c, sw, da, d in [(196, CYAN, 2.5, "120 60 40 300", 16), (212, PURPLE, 2, "60 140 200 90", -22), (228, CLOUD, 1.2, "20 50", 30)])
 TYPED = "→ scan → sign → deploy → chill"
 steps = len(TYPED) + 14
-hero = svg(W, H, "Snowell (Abel Tiene), DevSecOps, infrastructure and cybersecurity. A full moon, "
+hero = svg(W, H, "Snowell (Abel), DevSecOps, infrastructure and cybersecurity. A full moon, "
            "wrapped in purple-lit clouds and a cyan energy aura.", f'''
 <rect width="{W}" height="{H}" rx="20" fill="url(#sky)"/>
 {stars}
@@ -106,7 +106,7 @@ hero = svg(W, H, "Snowell (Abel Tiene), DevSecOps, infrastructure and cybersecur
   <rect x="-60" width="{W + 120}" height="{H}" filter="url(#cPurple)"><animateTransform attributeName="transform" type="translate" values="0 0;-24 -6;0 0" dur="16s" repeatCount="indefinite"/></rect>
   <rect x="-60" width="{W + 120}" height="{H}" filter="url(#cWhite)"><animateTransform attributeName="transform" type="translate" values="0 0;20 -4;0 0" dur="12s" repeatCount="indefinite"/></rect>
 </g>
-<text x="640" y="118" font-size="18" fill="{CYAN}" letter-spacing="7">ABEL TIENE AKA</text>
+<text x="640" y="118" font-size="18" fill="{CYAN}" letter-spacing="7">ABEL AKA</text>
 <text class="s" x="630" y="212" font-size="104" font-weight="900" font-style="italic" fill="url(#title)" filter="url(#glow)" letter-spacing="2">SNOWELL</text>
 <text x="642" y="262" font-size="20" fill="{TEXT}">DevSecOps • Infrastructure • Cybersecurity</text>
 <text class="s" x="642" y="310" font-size="28" font-style="italic" font-weight="600" fill="{PURPLE}" filter="url(#glow)">Automate. Secure. Monitor. Repeat.</text>
@@ -149,7 +149,7 @@ header("toolbox", "04", "TOOLBOX", "wrench")
 header("telemetry", "05", "TELEMETRY", "chart", "GitHub + GitLab activity, regenerated every day.")
 
 # ================================================================ WHOAMI
-rows = [("Name", "Abel Tiene"), ("Alias", "Snowell"), ("Role", "Final-year engineering student"), ("School", "EPITA"), ("Major", "DevSecOps")]
+rows = [("Name", "Abel"), ("Alias", "Snowell"), ("Role", "Final-year engineering student"), ("School", "EPITA"), ("Major", "DevSecOps")]
 mid = [("pin", "Location", ["Paris / Rennes"]),
        ("target", "Focus", ["Cloud & infra security", "Infrastructure as Code", "CI/CD security", "Network security", "Observability"]),
        ("chat", "Languages", ["French (native) · English (C1)"])]
@@ -164,7 +164,7 @@ left = "".join(f'<text x="56" y="{WH // 2 - 70 + i * 38}" font-size="17"><tspan 
 quote = (f'<text class="s" x="1135" y="{WH // 2 - 50}" font-size="27" font-style="italic" fill="{CLOUD}" text-anchor="end" filter="url(#glow)">'
          f'<tspan x="1135" dy="0">“Build secure systems.</tspan><tspan x="1135" dy="38">Automate the boring.</tspan><tspan x="1135" dy="38">Stay curious.”</tspan></text>'
          f'<text class="s" x="1135" y="{WH // 2 + 72}" font-size="22" font-style="italic" fill="{PURPLE}" text-anchor="end">— Snowell</text>')
-write("whoami.svg", svg(1200, WH, "whoami: Abel Tiene, alias Snowell, final-year engineering student at EPITA, DevSecOps major. Paris / Rennes. "
+write("whoami.svg", svg(1200, WH, "whoami: Abel, alias Snowell, final-year engineering student at EPITA, DevSecOps major. Paris / Rennes. "
                         "Focus: cloud and infrastructure security, infrastructure as code, CI/CD security, network security, observability. "
                         "French native, English C1. Motto: build secure systems, automate the boring, stay curious.",
                         panel(1200, WH) + left + f'<line x1="476" y1="36" x2="476" y2="{WH - 36}" stroke="{LINE}" stroke-width="2"/>' + "".join(mcol) + quote))

@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Snowell (Abel Tiene): DevSecOps, infrastructure and cybersecurity. A full moon wrapped in purple-lit clouds and a cyan energy aura.">
+  <img src="assets/hero.svg" width="100%" alt="Snowell (Abel): DevSecOps, infrastructure and cybersecurity. A full moon wrapped in purple-lit clouds and a cyan energy aura.">
 </p>
 
 <p align="center">
   <a href="https://abel.bailo.space"><img src="https://img.shields.io/badge/Portfolio-abel.bailo.space-00D9F5?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0c1130" alt="Portfolio"></a>
   <a href="https://gitlab.com/well-arch1"><img src="https://img.shields.io/badge/GitLab-well--arch1-9B5CFF?style=for-the-badge&logo=gitlab&logoColor=white&labelColor=0c1130" alt="GitLab"></a>
-  <a href="https://www.linkedin.com/in/abel-tiene-14292434b"><img src="https://img.shields.io/badge/LinkedIn-Abel%20Tiene-00D9F5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0c1130" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/abel-tiene-14292434b"><img src="https://img.shields.io/badge/LinkedIn-Abel-00D9F5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0c1130" alt="LinkedIn"></a>
   <a href="mailto:tieneabel04@gmail.com"><img src="https://img.shields.io/badge/Contact-let's%20connect-9B5CFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0c1130" alt="Contact"></a>
 </p>
 
 <img src="assets/sections/whoami.svg" width="100%" alt="01 — Whoami">
-<img src="assets/whoami.svg" width="100%" alt="Abel Tiene, alias Snowell. Final-year engineering student at EPITA, DevSecOps major, Paris / Rennes. Focus: cloud and infrastructure security, infrastructure as code, CI/CD security, network security, observability. French native, English C1.">
+<img src="assets/whoami.svg" width="100%" alt="Abel, alias Snowell. Final-year engineering student at EPITA, DevSecOps major, Paris / Rennes. Focus: cloud and infrastructure security, infrastructure as code, CI/CD security, network security, observability. French native, English C1.">
 
 <img src="assets/sections/pipeline.svg" width="100%" alt="02 — The pipeline">
 <img src="assets/pipeline.svg" width="100%" alt="Pipeline: commit (GitLab CI), analyse (Semgrep, Gitleaks), build (Docker, Trivy), sign (Cosign), deploy (Ansible, Kubernetes), monitor (Prometheus, Wazuh).">
@@ -37,7 +37,7 @@
 <p align="center">
   <a href="https://abel.bailo.space"><img src="https://img.shields.io/badge/Portfolio-abel.bailo.space-00D9F5?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0c1130" alt="Portfolio"></a>
   <a href="https://gitlab.com/well-arch1"><img src="https://img.shields.io/badge/GitLab-well--arch1-9B5CFF?style=for-the-badge&logo=gitlab&logoColor=white&labelColor=0c1130" alt="GitLab"></a>
-  <a href="https://www.linkedin.com/in/abel-tiene-14292434b"><img src="https://img.shields.io/badge/LinkedIn-Abel%20Tiene-00D9F5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0c1130" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/abel-tiene-14292434b"><img src="https://img.shields.io/badge/LinkedIn-Abel-00D9F5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0c1130" alt="LinkedIn"></a>
   <a href="mailto:tieneabel04@gmail.com"><img src="https://img.shields.io/badge/Contact-let's%20connect-9B5CFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0c1130" alt="Contact"></a>
 </p>
 
